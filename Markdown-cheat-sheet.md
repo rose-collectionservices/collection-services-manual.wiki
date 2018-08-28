@@ -1,0 +1,92 @@
+# Markdown cheat sheet
+
+* [1.0 Headings](#10-headings)
+* [2.0 Lists](#20-lists)
+  * [2.1 Unordered lists](#21-unordered-lists)
+  * [2.2 Ordered lists](#22-ordered-lists)
+* [3.0 Links](#30-links)
+  * [3.1 External links](#31-external-links)
+  * [3.2 Links to other GitHub documents](#32-links-to-other-github-documents)
+  * [3.3 Links to headings within the same GitHub document](#33-links-to-headings-within-the-same-github-document)
+
+
+## 1.0 Headings
+
+Use 1-6 hash marks (#) at the beginning of a heading. The number of hash marks used corresponds to the equivalent HTML header. A space is required between the final hash mark and the heading.
+
+For example, the headings used in this post are encoded like this:
+
+```
+# Markdown cheat sheet
+## 1.0 Headings
+### 2.1 Unordered lists
+```
+
+## 2.0 Lists
+
+### 2.1 Unordered lists
+
+Use an asterisk (*) followed by a space to create a bulleted list. Use the tab key to indent the asterisk to create a sub-list. A blank line is required both before and after the list.
+
+For example:
+
+``` 
+    * Item one
+    * Item two
+        * Sub-item one
+```
+
+The above example will display like this:
+
+* Item one
+* Item two
+   * Sub-item one
+
+### 2.2 Ordered lists
+
+```
+1. Item one
+2. Item two
+   1. Sub-item one
+3. Item three
+```
+
+The above example will display like this:
+
+1. Item one
+2. Item two
+   1. Sub-item one
+3. Item three
+
+*Note:* The numbers used in creating an ordered list don't actually matter. For example, the following:
+
+```
+1. Item one
+1. Item two
+1. Item three
+```
+
+will still display like this:
+
+1. Item one
+1. Item two
+1. Item three
+
+## 3.0 Links
+
+### 3.1 External links
+
+To create a link to an external site, use the following syntax: `[hyperlinked text](<www.websiteAddress.com> "www.websiteAddress")`
+
+For example, the following was used to create this link to [Emory University](<www.emory.edu> "www.emory.edu"):
+
+```
+The following was used to create this link to [Emory University](<www.emory.edu> "www.emory.edu").
+```
+
+The text contained within speech marks will appear if a user hovers over the linked text.
+
+### 3.2 Links to other GitHub documents
+
+
+
