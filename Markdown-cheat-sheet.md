@@ -94,7 +94,7 @@ For example, when linking to a page within the same repository, like [01-Overvie
 
 ```
 when linking to a page within the same repository, like
-[01-Overview of Archival Processing](/01-OVERVIEW%20OF%20ARCHIVAL%20PROCESSING#overview-of-archival-processing),
+[01-Overview of Archival Processing](/01-OVERVIEW%20OF%20ARCHIVAL%20PROCESSING),
 the following syntax should be used
 ```
 
