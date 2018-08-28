@@ -88,5 +88,9 @@ The text contained within speech marks will appear if a user hovers over the lin
 
 ### 3.2 Links to other GitHub documents
 
+To create a link to another GitHub document, use the following syntax: `[hyperlinked text](path/to/GitHub/document)`
+
+For example, the following was used to create this link to [01-
+
 
 
