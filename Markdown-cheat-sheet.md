@@ -8,6 +8,7 @@
   * [3.1 External links](#31-external-links)
   * [3.2 Links to other GitHub documents](#32-links-to-other-github-documents)
   * [3.3 Links to headings within the same GitHub document](#33-links-to-headings-within-the-same-github-document)
+* [4.0 Images](#40-images)
 
 
 ## 1.0 Headings
@@ -99,3 +100,16 @@ the following syntax should be used
 ```
 
 *Note:* When a file name contains spaces, use `%20` in place of the space (as in the above example).
+
+### 3.3 Links to headings within the same GitHub document
+
+To create a link to a heading within the current GitHub document, us the following syntax: `[hyperlinked text](#heading)`.
+
+For example, this link to [section 1.0](#10-headings) of this document is encoded like this:
+
+```
+[section 1.0](#10-headings)
+```
+
+*Note:* In the second set of parentheses, remove any punctuation, replace spaces with a hyphen (-), and user all lower caps.
+
