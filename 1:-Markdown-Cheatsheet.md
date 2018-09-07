@@ -1,4 +1,4 @@
-# 1: Markdown Cheatsheet
+# Markdown Cheatsheet
 
 * [1.0 Headings](#10-headings)
 * [2.0 Emphasis](#20-emphasis)
